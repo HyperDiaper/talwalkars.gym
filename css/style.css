@@ -754,6 +754,11 @@ h4 { font-size: 1.1rem; }
   display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center;
   margin-bottom: 96px;
 }
+
+/* ─── PERSONAL TRAINING PAGE ─── */
+.pt-grid {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center;
+}
 .fac-detail-grid.reverse { direction: rtl; }
 .fac-detail-grid.reverse > * { direction: ltr; }
 .fac-img-wrap { height: 420px; overflow: hidden; }
@@ -781,7 +786,7 @@ h4 { font-size: 1.1rem; }
 
   .contact-grid { grid-template-columns: 1fr; gap: 48px; }
   .footer-top { grid-template-columns: 1fr 1fr; }
-  .fac-detail-grid { grid-template-columns: 1fr; gap: 32px; }
+  .fac-detail-grid, .pt-grid { grid-template-columns: 1fr; gap: 32px; }
   .fac-detail-grid.reverse { direction: ltr; }
 }
 
@@ -790,6 +795,7 @@ h4 { font-size: 1.1rem; }
   .nav { padding: 0 20px; }
   .hero-content { padding: 0 20px 60px; }
   .about-strip { padding: 36px 20px; }
+  .about-strip-inner { flex-direction: column; text-align: center; gap: 24px; }
   .hours-band { padding: 36px 20px; }
   .hours-inner { gap: 32px; }
   .hours-note { display: none; }
